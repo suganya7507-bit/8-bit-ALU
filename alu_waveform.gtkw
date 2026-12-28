@@ -1,0 +1,30 @@
+[*]
+[*] GTKWave Analyzer v3.3.108 (w)1999-2020 BSI
+[*] Mon Dec 28 17:20:56 2026
+[*]
+[dumpfile] "C:\Users\Suganya\8-bit-ALU\alu.vcd"
+[dumpfile_mtime] "Mon Dec 28 17:09:50 2026"
+[dumpfile_size] 2167
+[savefile] "C:\Users\Suganya\8-bit-ALU\alu_waveform.gtkw"
+[timestart] 0
+[size] 1920 957
+[pos] -141 -138
+*-15.790566 89200 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 318
+[signals_width] 251
+[sst_expanded] 1
+[sst_vpaned_height] 277
+@24
+alu_tb.A[7:0]
+alu_tb.B[7:0]
+@28
+alu_tb.carry
+alu_tb.negative
+alu_tb.overflow
+@24
+alu_tb.result[7:0]
+@28
+alu_tb.zero
+alu_tb.opcode[2:0]
+[pattern_trace] 1
+[pattern_trace] 0
